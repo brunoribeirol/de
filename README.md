@@ -5,6 +5,11 @@ Computer Science, 2026.2). Each exercise builds the same underlying skill —
 declaring data-lake infrastructure explicitly, instead of letting a tool
 infer it — with a different piece of the stack per cycle.
 
+**Status:** the course finished in December 2026, and all six labs are
+merged. The group project they fed — Part 1 (AV1) and Part 2 (AV2), the
+latter built from the patterns of Labs 04–06 — lives in its own repository,
+[`eda262-projeto-g07`](https://github.com/brunoribeirol/eda262-projeto-g07).
+
 ## Labs
 
 | Lab | Topic | IaC | Status |
